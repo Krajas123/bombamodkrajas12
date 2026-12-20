@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "bombamod",
+  "version": "${version}",
+  "name": "BombaMod",
+  "description": "Symulacja efektow - czysto wizualna, po stronie klienta, nic nie wysyla do sieci.",
+  "authors": ["twojnick"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["pl.twojnick.bombamod.BombaModClient"]
+  },
+  "mixins": [
+    { "config": "bombamod.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
